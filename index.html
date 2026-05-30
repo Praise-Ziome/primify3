@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primify Apparel — Timeless Classic Designs</title>
+  <meta name="description" content="Primify Apparel creates custom clothing and fashion solutions tailored to your style, brand, and vision. From unique outfits to professional uniforms." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Favicon placeholder SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23f2cfd6' stroke='%236b1a2a' stroke-width='4'/><text y='.9em' font-size='60' x='50%' text-anchor='middle' fill='%236b1a2a'>P</text></svg>">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">
+        <div class="nav-logo-circle">
+          <!-- Replace src with actual logo image path -->
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+            <circle cx="50" cy="50" r="50" fill="#f2cfd6"/>
+            <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+              font-family="Cormorant Garamond, serif" font-size="42" font-weight="600"
+              fill="#6b1a2a">P</text>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">PRIMIFY</span>
+          <span class="nav-logo-tagline">Timeless Classic Designs</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Request a Design</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#collections">Collections</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-decor-circle"></div>
+    <div class="hero-decor-circle"></div>
+    <div class="hero-decor-circle"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Luxury Fashion House</p>
+
+        <h1 class="hero-title">
+          Fashion <em>Designed</em><br>
+          to Make You<br>
+          Stand Out
+        </h1>
+
+        <p class="hero-subtitle">
+          Primify Apparel creates custom clothing and fashion solutions tailored to your style, brand, and vision. From unique outfits to professional uniforms, we bring ideas to life through quality craftsmanship and attention to detail.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Request a Design &#8594;</a>
+          <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value"><span data-count="50">0</span>+</div>
+            <div class="hero-stat-label">Designs Created</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">100%</div>
+            <div class="hero-stat-label">Custom-Made Solutions</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">★</div>
+            <div class="hero-stat-label">Quality Craftsmanship</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-logo-showcase">
+          <!-- Replace with actual logo image: <img src="logo.png" alt="Primify Apparel Logo"> -->
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+            <defs>
+              <radialGradient id="logoGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#fbe8ed"/>
+                <stop offset="100%" stop-color="#d4909f"/>
+              </radialGradient>
+            </defs>
+            <circle cx="150" cy="150" r="150" fill="url(#logoGrad)"/>
+            <!-- Stylized P monogram -->
+            <path d="M105 80 Q105 80 105 220" stroke="#6b1a2a" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <path d="M105 80 Q160 75 168 110 Q175 140 130 148 L105 148" stroke="#6b1a2a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Needle accent -->
+            <line x1="152" y1="60" x2="152" y2="100" stroke="#6b1a2a" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="152" cy="60" r="5" fill="#6b1a2a"/>
+            <circle cx="152" cy="63" r="2.5" fill="#fbe8ed"/>
+            <!-- Brand name -->
+            <text x="150" y="248" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="700" font-size="24" fill="#6b1a2a" letter-spacing="6">PRIMIFY</text>
+            <text x="150" y="265" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="400" font-size="12" fill="#8b2a3a" letter-spacing="4">APPAREL</text>
+            <text x="150" y="282" text-anchor="middle" font-family="Jost, sans-serif" font-weight="300" font-size="9" fill="#9a6070" letter-spacing="3">TIMELESS CLASSIC DESIGNS</text>
+          </svg>
+        </div>
+
+        <div class="hero-floater hero-floater-1">
+          <span class="dot"></span>
+          Custom Designs Available
+        </div>
+        <div class="hero-floater hero-floater-2">
+          <span class="dot"></span>
+          Bulk Orders Welcome
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       SERVICES SECTION
+  ══════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-intro">Whether you're looking for a one-of-a-kind outfit, branded uniforms, or expert tailoring, Primify Apparel delivers fashion solutions designed around your needs.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">✂️</div>
+          <div class="service-number">01</div>
+          <h3 class="service-title">Custom Clothing Design</h3>
+          <p class="service-desc">Work with us to create outfits tailored to your personal style, event, or brand identity.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">👔</div>
+          <div class="service-number">02</div>
+          <h3 class="service-title">Uniform Design & Production</h3>
+          <p class="service-desc">Professional uniforms for schools, businesses, churches, hospitality, and corporate teams.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🪡</div>
+          <div class="service-number">03</div>
+          <h3 class="service-title">Tailoring & Alterations</h3>
+          <p class="service-desc">Precise adjustments and alterations to ensure the perfect fit and finish.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">📦</div>
+          <div class="service-number">04</div>
+          <h3 class="service-title">Bulk Apparel Orders</h3>
+          <p class="service-desc">Reliable production for organizations, events, and growing brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       COLLECTIONS SECTION
+  ══════════════════════════════════ -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="collections-header">
+        <div>
+          <p class="section-label">Curated Styles</p>
+          <h2 class="section-title">Featured Collections</h2>
+        </div>
+        <a href="#contact" class="btn btn-outline">Commission a Piece</a>
+      </div>
+
+      <div class="collections-grid">
+        <div class="collection-card reveal" style="background: linear-gradient(160deg, #e8b4c0 0%, #c4788a 50%, #8b2a3a 100%);">
+          <div class="collection-pattern">👔</div>
+          <div class="collection-overlay">
+            <span class="collection-badge">Collection 01</span>
+            <h3 class="collection-name">Corporate Elegance</h3>
+            <p class="collection-desc">Professional wear designed to represent your brand with confidence and style.</p>
+          </div>
+        </div>
+
+        <div class="collection-card reveal" style="background: linear-gradient(160deg, #f2cfd6 0%, #d4909f 50%, #9a3a50 100%);">
+          <div class="collection-pattern">🧵</div>
+          <div class="collection-overlay">
+            <span class="collection-badge">Collection 02</span>
+            <h3 class="collection-name">Traditional & Cultural Wear</h3>
+            <p class="collection-desc">Beautiful garments that celebrate heritage while embracing modern design.</p>
+          </div>
+        </div>
+
+        <div class="collection-card reveal" style="background: linear-gradient(160deg, #fbe8ed 0%, #e8b4c0 50%, #c4788a 100%);">
+          <div class="collection-pattern">👗</div>
+          <div class="collection-overlay">
+            <span class="collection-badge">Collection 03</span>
+            <h3 class="collection-name">Casual & Lifestyle</h3>
+            <p class="collection-desc">Comfortable everyday fashion crafted with quality materials and contemporary styling.</p>
+          </div>
+        </div>
+
+        <div class="collection-card reveal" style="background: linear-gradient(160deg, #6b1a2a 0%, #4a0f1c 50%, #2a0e16 100%);">
+          <div class="collection-pattern">✨</div>
+          <div class="collection-overlay">
+            <span class="collection-badge">Collection 04</span>
+            <h3 class="collection-name">Special Occasion Wear</h3>
+            <p class="collection-desc">Custom pieces designed for weddings, graduations, celebrations, and memorable events.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       ABOUT SECTION
+  ══════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-visual reveal">
+        <div class="about-logo-wrap">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" width="280" height="280">
+            <defs>
+              <radialGradient id="aboutLogoGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#fbe8ed"/>
+                <stop offset="100%" stop-color="#d4909f"/>
+              </radialGradient>
+            </defs>
+            <circle cx="150" cy="150" r="150" fill="url(#aboutLogoGrad)"/>
+            <path d="M105 80 Q105 80 105 220" stroke="#6b1a2a" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <path d="M105 80 Q160 75 168 110 Q175 140 130 148 L105 148" stroke="#6b1a2a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="152" y1="60" x2="152" y2="100" stroke="#6b1a2a" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="152" cy="60" r="5" fill="#6b1a2a"/>
+            <circle cx="152" cy="63" r="2.5" fill="#fbe8ed"/>
+            <text x="150" y="248" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="700" font-size="24" fill="#6b1a2a" letter-spacing="6">PRIMIFY</text>
+            <text x="150" y="265" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="400" font-size="12" fill="#8b2a3a" letter-spacing="4">APPAREL</text>
+            <text x="150" y="282" text-anchor="middle" font-family="Jost, sans-serif" font-weight="300" font-size="9" fill="#9a6070" letter-spacing="3">TIMELESS CLASSIC DESIGNS</text>
+          </svg>
+        </div>
+        <div class="about-stat-card">
+          <div class="val">50+</div>
+          <div class="lbl">Designs</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="val">100%</div>
+          <div class="lbl">Custom</div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">Crafting Fashion<br>with Purpose</h2>
+        <div class="about-text">
+          <p>At Primify Apparel, we believe clothing is more than fabric. It is a form of self-expression, confidence, and identity.</p>
+          <p>Our mission is to create stylish, high-quality garments that help individuals and organizations present themselves with pride. Through creativity, craftsmanship, and attention to detail, we transform ideas into wearable designs that leave a lasting impression.</p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="about-highlight">Quality Materials</div>
+          <div class="about-highlight">Custom Designs</div>
+          <div class="about-highlight">Attention to Detail</div>
+          <div class="about-highlight">Client-Focused Service</div>
+        </div>
+
+        <a href="#contact" class="btn btn-light">Start Your Project &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       WHY CHOOSE US
+  ══════════════════════════════════ -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="why-header reveal">
+        <p class="section-label">Why Primify</p>
+        <h2 class="section-title">Why Clients Choose Primify Apparel</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <span class="why-icon">🎨</span>
+          <h3 class="why-title">Personalized Designs</h3>
+          <p class="why-desc">Every project is tailored to the client's unique needs and preferences.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">🏆</span>
+          <h3 class="why-title">Quality Craftsmanship</h3>
+          <p class="why-desc">Carefully constructed garments designed for durability and comfort.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">⏱️</span>
+          <h3 class="why-title">Reliable Delivery</h3>
+          <p class="why-desc">Committed to meeting agreed timelines without compromising quality.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">💬</span>
+          <h3 class="why-title">Professional Service</h3>
+          <p class="why-desc">Clear communication and a smooth experience from consultation to delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       PORTFOLIO SECTION
+  ══════════════════════════════════ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio-header reveal">
+        <p class="section-label">Our Work</p>
+        <h2 class="section-title">Our Recent Work</h2>
+        <p class="section-intro" style="margin-bottom: 2rem;">Explore a selection of garments and fashion projects created for individuals, businesses, and organizations.</p>
+      </div>
+
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="custom">Custom Wear</button>
+        <button class="filter-btn" data-filter="corporate">Corporate Uniforms</button>
+        <button class="filter-btn" data-filter="event">Event Apparel</button>
+        <button class="filter-btn" data-filter="traditional">Traditional Wear</button>
+        <button class="filter-btn" data-filter="fashion">Fashion Collections</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-category="fashion">
+          <div class="portfolio-pattern">👗</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#f2cfd6 0%,#c4788a 50%,#6b1a2a 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Fashion Collection</span></div>
+        </div>
+        <div class="portfolio-item" data-category="corporate">
+          <div class="portfolio-pattern">👔</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#e8b4c0 0%,#8b2a3a 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Corporate Uniforms</span></div>
+        </div>
+        <div class="portfolio-item" data-category="traditional">
+          <div class="portfolio-pattern">🪡</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#fbe8ed 0%,#d4909f 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Traditional Wear</span></div>
+        </div>
+        <div class="portfolio-item" data-category="custom">
+          <div class="portfolio-pattern">✨</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#4a0f1c 0%,#8b2a3a 50%,#e8b4c0 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Custom Wear</span></div>
+        </div>
+        <div class="portfolio-item" data-category="event">
+          <div class="portfolio-pattern">🎀</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#c4788a 0%,#fbe8ed 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Event Apparel</span></div>
+        </div>
+        <div class="portfolio-item" data-category="fashion">
+          <div class="portfolio-pattern">🧵</div>
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#6b1a2a 0%,#c4788a 100%);"></div>
+          <div class="portfolio-item-content"><span class="portfolio-item-label">Fashion Collection</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <p class="section-label">Client Voices</p>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+
+      <div class="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The quality exceeded my expectations. The attention to detail and perfect fit made all the difference."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Amara Chikwanda</div>
+              <div class="testimonial-role">Individual Client</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Primify Apparel delivered professional uniforms that elevated our brand image. Truly exceptional work."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">T</div>
+            <div>
+              <div class="testimonial-name">Tanaka Moyo</div>
+              <div class="testimonial-role">Corporate Client</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Excellent service from consultation to final delivery. Highly recommended for anyone seeking quality fashion."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <div class="testimonial-name">Sasha Ndlovu</div>
+              <div class="testimonial-role">Event Organizer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       CTA SECTION
+  ══════════════════════════════════ -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <p class="cta-label">Get Started</p>
+      <h2 class="cta-title">Ready to Bring Your Fashion Ideas to Life?</h2>
+      <p class="cta-text">Whether you need custom clothing, uniforms, or expert tailoring services, Primify Apparel is ready to help you create something exceptional.</p>
+      <a href="#contact" class="btn btn-light">Get Started Today &#8594;</a>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       CONTACT SECTION
+  ══════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-info reveal">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Create Something Remarkable</h2>
+        <p class="contact-tagline">Have a design in mind or need professional apparel solutions? Reach out today and let's discuss your project.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">Phone</span>
+              <span class="contact-item-value">+263 XX XXX XXXX</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">💬</div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">WhatsApp</span>
+              <span class="contact-item-value">+263 XX XXX XXXX</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-value">hello@primifyapparel.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <span class="contact-item-label">Location</span>
+              <span class="contact-item-value">Harare, Zimbabwe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.69a8.18 8.18 0 0 0 4.77 1.52V6.74a4.85 4.85 0 0 1-1.01-.05z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" placeholder="+263 XX XXX XXXX" />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option value="custom">Custom Clothing Design</option>
+              <option value="uniform">Uniform Design & Production</option>
+              <option value="tailoring">Tailoring & Alterations</option>
+              <option value="bulk">Bulk Apparel Orders</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project</label>
+            <textarea id="message" name="message" placeholder="Describe your vision, requirements, or any questions you have..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Send Message &#8594;
+          </button>
+        </form>
+
+        <div id="formSuccess" class="form-success">
+          <div class="form-success-icon">✉️</div>
+          <h3 class="form-success-title">Message Received!</h3>
+          <p class="form-success-text">Thank you for reaching out. We'll be in touch within 24 hours to discuss your project.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-name">Primify</div>
+          <div class="footer-brand-tagline">Custom Fashion • Tailoring • Uniform Design</div>
+          <p class="footer-brand-desc">Creating timeless, classic designs that help individuals and organizations express their identity with pride and confidence.</p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Services</p>
+          <ul class="footer-links">
+            <li><a href="#services">Custom Clothing Design</a></li>
+            <li><a href="#services">Uniform Design</a></li>
+            <li><a href="#services">Tailoring & Alterations</a></li>
+            <li><a href="#services">Bulk Apparel Orders</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Primify Apparel. All Rights Reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="footer-social" aria-label="Facebook">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer-social" aria-label="TikTok">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 12.68 0V8.69a8.18 8.18 0 0 0 4.77 1.52V6.74a4.85 4.85 0 0 1-1.01-.05z"/></svg>
+          </a>
+          <a href="#" class="footer-social" aria-label="WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
